@@ -1,0 +1,55 @@
+Berikut widget-widget yang digunakan dalam aplikasi “MyShop Mini” beserta fungsinya:
+
+1. Scaffold
+
+Struktur dasar halaman.
+
+Menyediakan AppBar dan body.
+
+2. AppBar
+
+Menampilkan judul halaman seperti "MyShop Mini" dan nama kategori.
+
+3. Column
+
+Menyusun widget secara vertikal.
+
+Dipakai di HomeScreen, ProductListScreen, dan ProductDetailScreen.
+
+4. Row
+
+Menyusun widget secara horizontal.
+
+Digunakan di HomeScreen untuk menampilkan 3 kategori dalam satu baris.
+
+5. Card
+
+Sebagai container bergaya kartu untuk kategori dan produk.
+
+Menampung icon, nama, dan harga.
+
+6. InkWell / GestureDetector
+
+Memberi efek klik dan menangani event onTap.
+
+Digunakan saat kategori atau produk ditekan.
+
+7. Icon
+
+Menampilkan ikon kategori atau ikon produk.
+
+8. Text
+
+Menampilkan teks seperti judul, nama produk, dan harga.
+
+9. GridView.count
+
+Menampilkan daftar produk dalam bentuk grid dengan 2 kolom.
+
+10. Navigator.push
+
+Memindahkan halaman dari Home → ProductList → ProductDetail.
+
+11. Navigator.pop
+
+Kembali ke halaman sebelumnya (dari ProductDetail ke ProductList).
